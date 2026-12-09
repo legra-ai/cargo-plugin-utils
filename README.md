@@ -25,7 +25,7 @@ Add to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-cargo-plugin-utils = "0.0.48"
+cargo-plugin-utils = "0.0.49"
 ```
 
 ## Development
