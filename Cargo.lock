@@ -104,7 +104,7 @@ dependencies = [
 
 [[package]]
 name = "cargo-plugin-utils"
-version = "0.0.50"
+version = "0.0.51"
 dependencies = [
  "anyhow",
  "cargo_metadata",
